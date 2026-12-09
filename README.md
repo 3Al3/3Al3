@@ -21,11 +21,4 @@ Los repos son privados. Esto es lo que hay en cada uno:
 Las pruebas son las funciones `def test_` de cada repo. El gráfico de contribuciones de más abajo
 muestra los commits sin abrir el código.
 
-### Cómo trabajo
-
-- **Django de punta a punta:** modelos, servicios y selectores, vistas y plantillas.
-- **Pruebas antes de entregar:** pytest y factory_boy, más recorridos completos con Playwright.
-- **PostgreSQL, Docker y despliegue propio:** el mismo equipo construye y mantiene.
-- **Detalles de Chile bien resueltos:** pesos, WhatsApp y celulares `+56`.
-
 **[3al3.cl](https://3al3.cl)** · **[LinkedIn](https://www.linkedin.com/in/manuel-alejandro-mej%C3%ADas-puebla-175005283/)**
