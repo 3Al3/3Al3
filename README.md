@@ -1,45 +1,31 @@
-# ¡Hola, soy Manuel Alejandro! 👋
+<a href="https://3al3.cl"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-oscuro.svg">
+  <img src="assets/hero-claro.svg" width="830" alt="Alejandro Mejías, Full Stack Python/Django en Talca. Pruebas escritas por proyecto: Strongest 847, Proteínas Mayoristas 530, Lubricentro Las Rastras 1.453, 3al3.cl 32, otros 4 repos 271. Total: 3.133 pruebas y 693 commits.">
+</picture></a>
 
-Soy un desarrollador apasionado por el __desarrollo web__. Actualmente, estoy aprendiendo nuevos lenguajes como __Golang__.
+Soy **Alejandro Mejías**, desarrollador Full Stack Python/Django en Talca, Chile. Fundé
+**[3al3](https://3al3.cl)**: construyo, alojo y mantengo sistemas a medida para negocios que
+ya no caben en una plantilla ni en una planilla, como tiendas online, software de gestión e
+integraciones con IA. Hablas directo con quien programa.
 
-## 🚀 Acerca de mí:
-- 💻 Trabajo principalmente con Django.
+### Detrás de cada cifra
 
-## 🛠 Tecnologías y Herramientas:
-Aquí te dejo las tecnologías y herramientas con las que trabajo, organizadas en categorías:
+Los repos son privados. Esto es lo que hay en cada uno:
 
-### Frontend:
-- 💻 **HTML**, **CSS**, **JavaScript**
-### Backend:
-- 🔙 **Django**
+- **[Strongest](https://strongest.cl)** · e-commerce y gimnasio · 257 commits
+- **Proteínas Mayoristas** · tienda mayorista con stock compartido vía Bsale · 165 commits
+- **Lubricentro Las Rastras** · gestión del taller, con roles y CRM · 179 commits
+- **[3al3.cl](https://3al3.cl)** · landing, CRM y analítica propia · 42 commits
+- **Otros 4 repos** · proyectos que no nombro · 50 commits
 
-### Bases de Datos:
-- 🗄️ **MongoDB**, **PostgreSQL**, **MySQL**
+Las pruebas son las funciones `def test_` de cada repo. El gráfico de contribuciones de más abajo
+muestra los commits sin abrir el código.
 
-### DevOps:
-- 🚀 **Docker**
+### Cómo trabajo
 
-### Otros:
-- 🤖 **Web Scraping**
+- **Django de punta a punta:** modelos, servicios y selectores, vistas y plantillas.
+- **Pruebas antes de entregar:** pytest y factory_boy, más recorridos completos con Playwright.
+- **PostgreSQL, Docker y despliegue propio:** el mismo equipo construye y mantiene.
+- **Detalles de Chile bien resueltos:** pesos, WhatsApp y celulares `+56`.
 
-## 🌟 Proyectos Destacados:
-Aquí te muestro algunos de mis proyectos más interesantes que puedes revisar y en los que puedes colaborar:
-
-### 🔥 Últimas Actividades en GitHub:
-(¡Este es un resumen visual de tu actividad!)
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=3Al3&show_icons=true&hide_title=true&hide=prs&count_private=true&theme=radical)
-
-### 📊 Lenguajes que más uso:
-![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=3Al3&layout=compact&theme=radical)
-
-## 🌍 Encuéntrame en:
-Aquí están mis redes sociales y otros enlaces donde puedes conectarte conmigo:
-
-- 🌐 [Mi sitio web/portafolio](https://web-production-df87.up.railway.app/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/manuel-alejandro-mej%C3%ADas-puebla-175005283/)
-
----
-
-Gracias por visitar mi perfil, ¡espero que te guste y no dudes en conectar conmigo! 😄
-
+**[3al3.cl](https://3al3.cl)** · **[LinkedIn](https://www.linkedin.com/in/manuel-alejandro-mej%C3%ADas-puebla-175005283/)**
